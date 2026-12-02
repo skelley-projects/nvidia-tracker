@@ -1,0 +1,117 @@
+{
+  "fetched_at": "2026-12-02T08:23:20.644Z",
+  "articles": [
+    {
+      "id": "c0c7287ee59eac7c7b5bdd8b95b3edd52ef17f0b2099ef8cbc7e048b7cb63375",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "published_at": "2026-12-02",
+      "source": "nvidia-blog",
+      "body_text": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip and a research humanoid built with Agile Robots. “We have to actually […]"
+    },
+    {
+      "id": "3fae9eb3c3040db1784dd20a11bd0dcc0fa5afec84d154954184b11c8be4fd46",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "“We’re going through a fundamental shift in developing and building software,” said Kari Briski, vice president of open models and software at NVIDIA, opening her spotlight session today at GTC Washington, D.C. For almost 30 years now, “developers were programming logic and instructions into computers,” she said, “and now we have software that reasons and […]"
+    },
+    {
+      "id": "7486f92aee53bd2c1baf9a09e0c36948f89b09bb731df989e029238e101fbc8d",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Putting agents to work requires secure, trusted infrastructure — and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work. Trust requires infrastructure controls built specifically for agents,” […]"
+    },
+    {
+      "id": "7bbbb31517cedfc78a02472e6ac2c5250c3579b72b18011a18bf123b10d4b541",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027. Buck, vice president of hyperscale and high-performance computing, spoke at a livestreamed spotlight session in […]"
+    },
+    {
+      "id": "ebd0cfe65adb5a4c41385e2e3d19d25498e6af2a71919051a5ec8dd65aa0e296",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA’s latest infrastructure through the AWS services and […]"
+    },
+    {
+      "id": "8a7311d1a47a0b3c333d01678c8ec095491fb23df46bcbf60008ec9ea76963e7",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Wireless networks are built to connect devices, but the same signals can also help them understand the physical world. NVIDIA Aerial Sense, a new open source portfolio announced today, extracts information from 5G and in future 6G signals to detect, track and locate objects without dedicated radar hardware. Aerial Sense includes software, developer tools, datasets […]"
+    },
+    {
+      "id": "8edc021ed3b536e56696c3a9733f674a4ca3875dd5636bbc183a0b76c779284c",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Satellite data helps communities detect wildfires, monitor crops and respond to disasters, but turning observations into actionable insights can take hours or days, delaying response and potentially putting lives at risk. NVIDIA GeoNeMo is a new open toolkit that helps developers build geospatial foundation models and agents to speed satellite data analysis across ground and […]"
+    },
+    {
+      "id": "868629a362e99bcff147eb2542a879763c376dfec6da241ea41bfe8cae79b281",
+      "url": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magnetic fields and radiation. It’s being developed […]"
+    },
+    {
+      "id": "c7ef57665e5e9d64429f1e62c751d665d76c7fec4df746587283f4d0e3e27833",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients. Being showcased at GTC Washington, D.C., the projects connect biological data, scientific reasoning and laboratory experiments, and extend physical AI into medical robotics. Bringing Specialized Stroke Care Closer to Patients For someone […]"
+    },
+    {
+      "id": "149ffec52895f1ca9ef0fe593a564ad063515c94911424bf654ec2469029ba3a",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Robots are expanding what American workers can accomplish, with advancements in physical AI — and a focus on safety engineered into every layer — helping these machines take on demanding work and offload dangerous tasks. For developers building robots, NVIDIA Halos is the only full-stack safety platform for physical AI, combining the NVIDIA IGX Thor […]"
+    },
+    {
+      "id": "151a0506ebc8a5b91c881a9eaa5bece8e1038e175f71de93cb7a7ba121a37f4d",
+      "url": "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+      "title": "America’s Industrial Expansion Accelerates With NVIDIA and Partners, Supporting Chip Production, Jobs and Local Suppliers",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "Across the U.S., NVIDIA and its partners are expanding manufacturing capacity to meet demand for accelerated computing. In addition, NVIDIA is working with industrial software partners to help reinvent American manufacturing — from how engineers design products and factories to how workers improve production, quality and safety. These investments are creating jobs across skilled trades, […]"
+    },
+    {
+      "id": "a659648f06ee7134f9559e022fa596abf718420d335887466ad58bc285d44901",
+      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/",
+      "title": "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "NVIDIA is introducing Model Risk Bench, a suite that builds on joint risk-management and evaluation work with Microsoft and contributions from the broader ecosystem, helping developers and enterprises assess model risks and evaluate potential mitigations. Working with partners across the Open Secure AI Alliance and the broader ecosystem, the Model Risk Bench brings together shared […]"
+    },
+    {
+      "id": "bbca157462792c029129aedbdfd1be99778594e2a304b2ed4355c61c9727d071",
+      "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/",
+      "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "A first-of-its-kind approach to quantum error correction using NVIDIA Groq 3 LPX systems delivers up to 5x higher accuracy and nearly 14x faster performance running the critical quantum error-correction decoding algorithms needed to build useful quantum supercomputers. Originally designed for inference, the LPX has delivered a breakthrough in decoding for quantum computing, NVIDIA research has […]"
+    },
+    {
+      "id": "d626a3e2ee5d3dea4730ac17031cc9541b7615fe91c5b0920d5d5de9bee34865",
+      "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
+      "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
+      "published_at": "2026-12-01",
+      "source": "nvidia-blog",
+      "body_text": "As agents begin to act on a user’s behalf, open source technologies enable users to control what models they run, as well as where and how they run them — including on their local hardware — helping make technological advancements more accessible, affordable and secure. The latest local AI hardware — including NVIDIA RTX Spark, […]"
+    }
+  ]
+}
