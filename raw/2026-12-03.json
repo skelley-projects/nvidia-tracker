@@ -1,0 +1,13 @@
+{
+  "fetched_at": "2026-12-03T13:01:29.144Z",
+  "articles": [
+    {
+      "id": "ccff98609472e203e704777121052ae2b4f0805c64eedae6a6d2b2ef03c52957",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "published_at": "2026-12-02",
+      "source": "nvidia-blog",
+      "body_text": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, took stock of the Genesis […]"
+    }
+  ]
+}
