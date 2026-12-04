@@ -1,0 +1,37 @@
+{
+  "fetched_at": "2026-12-04T19:31:50.876Z",
+  "articles": [
+    {
+      "id": "36e724c1e0046a5ffbb9e27e003c49cce45f5119da58d9a611d2f27345f61fa6",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "published_at": "2026-12-03",
+      "source": "nvidia-blog",
+      "body_text": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, […]"
+    },
+    {
+      "id": "8dce7fe41f4d36ee4a1f60e215d1608020fac5da0af92f8274328d36ed0299ab",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "published_at": "2026-12-03",
+      "source": "nvidia-blog",
+      "body_text": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is […]"
+    },
+    {
+      "id": "16452e534a99b4b6713d18f0c356cbea9a9c6b6fe1f0f37477009f9e51e4ab88",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "published_at": "2026-12-03",
+      "source": "nvidia-blog",
+      "body_text": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: building better quantum hardware faster and reducing the resources needed for applications in chemistry, […]"
+    },
+    {
+      "id": "cf1eed00b1ee7b2150a7c1392dcd1c5f04967ea11221a5ffd2e4e5f4cabe3da3",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "published_at": "2026-12-03",
+      "source": "nvidia-blog",
+      "body_text": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, global director of healthcare and life sciences […]"
+    }
+  ]
+}
