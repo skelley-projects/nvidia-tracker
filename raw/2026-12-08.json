@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08T00:14:06.143Z",
+  "fetched_at": "2026-12-08T22:09:50.402Z",
   "articles": [
     {
       "id": "8c371d069bd292e63ca4336573d9af5d71e81383d1695be867eb0b7ada918cd5",
@@ -16,6 +16,14 @@
       "published_at": "2026-12-07",
       "source": "nvidia-blog",
       "body_text": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place through Saturday, Dec. 12, in Sydney, with satellite events in Atlanta […]"
+    },
+    {
+      "id": "6cad49a270ff9675e820c6aa4296576e42f9634fd643498cbb04752b0ae40d26",
+      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+      "published_at": "2026-12-08",
+      "source": "nvidia-blog",
+      "body_text": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal knowledge with outside research, from field operations and executive strategy to cookie compliance and operations automation. Following […]"
     }
   ]
 }
